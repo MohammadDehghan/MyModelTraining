@@ -1,0 +1,9 @@
+torch
+polars
+pandas
+numpy
+timm
+pydicom
+opencv-python
+albumentations
+kaggle_evaluation 
